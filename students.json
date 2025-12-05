@@ -1,0 +1,37 @@
+[
+  {
+    "lastName": "Иванов",
+    "firstName": "Иван",
+    "middleName": "Иванович",
+    "groupNumber": "ПИ-21",
+    "averageGrade": 4.25
+  },
+  {
+    "lastName": "Петрова",
+    "firstName": "Мария",
+    "middleName": "Алексеевна",
+    "groupNumber": "ПИ-22",
+    "averageGrade": 3.90
+  },
+  {
+    "lastName": "Сидоров",
+    "firstName": "Павел",
+    "middleName": "Дмитриевич",
+    "groupNumber": "ПИ-21",
+    "averageGrade": 4.75
+  },
+  {
+    "lastName": "Федорова",
+    "firstName": "Анна",
+    "middleName": null,
+    "groupNumber": "ПИ-23",
+    "averageGrade": 4.10
+  },
+  {
+    "lastName": "Кузнецов",
+    "firstName": "Егор",
+    "middleName": "Сергеевич",
+    "groupNumber": "ПИ-22",
+    "averageGrade": 3.50
+  }
+]
